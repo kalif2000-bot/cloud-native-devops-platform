@@ -1,0 +1,3 @@
+- Minimal base images
+- Image vulnerability scanning
+- Readiness probes
